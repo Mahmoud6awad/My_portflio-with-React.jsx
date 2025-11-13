@@ -1,0 +1,119 @@
+
+.animation{
+  width: 300%;
+  translate: 100px 55px;
+}
+
+
+
+
+section.hero {
+    margin: 3rem;
+}
+
+section.hero .left-section{
+    flex-grow: 1;
+
+}
+section.hero .icon-verified {
+    color:var(--blue);
+    margin: 0.3rem;
+}
+
+section.hero .avatar {
+    width: 88px;
+    height: 88px;
+    object-fit: cover;
+    border-radius: 50%;
+    overflow: hidden;
+    padding: 1px;
+    box-shadow: 2px 2px 40px rgba(203 ,200,200,0.301) inset;
+    border :1px solid darkgray;
+}
+
+section.hero h1.title {
+    font-size: 2.85rem;
+    line-height: 3.3rem;
+    margin: 24px 0;
+    color:var(--title);
+
+}
+
+section.hero p.sub-title {
+    font-size: 0.9rem;
+    line-height: 1.65rem;
+    margin-bottom: 32px;
+    
+
+    color:var(--subtitle);
+    
+}
+section.hero .all-icons {
+    font-size: 1.2rem;
+    gap: 1.5rem;
+    color: var(--subtitle);
+    ;
+}
+
+section.hero .all-icons .icon:hover {
+    font-size: 1.3rem;
+    transition:  0.3s ;
+    cursor: pointer;
+    color: var(--icon-hover);
+
+
+}
+@media (max-width: 1250px) {
+  .animation{
+    display: none;
+  }
+}
+
+
+
+@media (max-width: 768px) {
+  section.hero {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin: 2rem 1rem;
+  }
+
+  section.hero .left-section {
+    order: 1;
+    width: 100%;
+  }
+
+  section.hero .right-section {
+    order: 2;
+    width: 100%;
+    margin-top: 2rem;
+  }
+
+  section.hero .parent-avatar {
+    position: relative;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    margin-bottom: 4rem; /* عشان نسيب مساحة للعلامة اللي تحت */
+  }
+
+  section.hero .icon-verified {
+    position: absolute;
+    bottom: -0.8rem;
+    right: 6.7rem;
+  }
+
+  section.hero h1.title,
+  section.hero p.sub-title {
+    text-align: center;
+  }
+
+  section.hero .all-icons {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+}
+
+
